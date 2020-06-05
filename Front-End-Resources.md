@@ -1,0 +1,4 @@
+# Front End Resources
+- https://www.katalon.com/ (An all-in-one test automation solution)
+- https://www.cypress.io/ (Fast, easy and reliable testing for anything that runs in a browser.)
+- http://codingheroes.io/resources/ (Resources for Building Beautiful Websites with HTML, CSS and JavaScript)
