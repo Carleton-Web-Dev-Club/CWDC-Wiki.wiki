@@ -3,3 +3,4 @@
 - https://opentdb.com/ (Trivia data API)
 - https://develop.battle.net/documentation/hearthstone/game-data-apis (Hearthstone Game Data API)
 - https://superheroapi.com/ (Super hero data API)
+- https://sv443.net/jokeapi/v2/ (Joke API)
